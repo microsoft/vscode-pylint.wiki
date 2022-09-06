@@ -7,20 +7,20 @@ You will need the following tools and packages:
 
 # Getting the project ready
 
-* Create virtual environment, activate it, and install packages:
-    * `python -m pip install nox black`
-    * `python -m pip install -r src/test/python_tests/requirements.txt` 
-    * `nox --session bundled_libs_install` 
+1. Create virtual environment, activate it, and install packages:
+    1. `python -m pip install nox black`
+    1. `nox --session setup` 
+    1. `python -m pip install -r src/test/python_tests/requirements.txt` 
 
-* Install npm packages by running `npm install ci`
+1. Install npm packages by running `npm install ci`
 
 Your project should now be ready to run and debug.
 
 # Linting Server
 
-Most of the linting code is in `bundled/linter/linter_server.py`, look in that file for examples on how to work with Language Server Protocol. This file is launched by VS Code, this launch configuration is in `src/common/linterLS.ts`. These two files are the main files needed for this project to work.
+Most of the linting code is in `bundled/tool/server.py`, look in that file for examples on how to work with Language Server Protocol. This file is launched by VS Code, this launch configuration is in `src/common/server.ts`. These two files are the main files needed for this project to work.
 
-Settings needed for this project are defined in `package.json`. These settings are generically read and passed to `linter_server.py` via language server protocol. This is done in `src/extension.ts`
+Settings needed for this project are defined in `package.json`. These settings are generically read and passed to `server.py` via language server protocol. This is done in `src/extension.ts`
 
 # Testing
 
