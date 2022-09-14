@@ -8,6 +8,8 @@ You will need the following tools and packages:
 # Getting the project ready
 
 1. Create virtual environment, activate it, and install packages:
+    1. `python -m venv .venv`, select this environment after creation.
+    1. Open a terminal and activate the selected environment. If using VS Code terminal, and you have selected the `.venv` environment, it should auto activate.
     1. `python -m pip install nox black`
     1. `nox --session setup` 
     1. `python -m pip install -r src/test/python_tests/requirements.txt` 
