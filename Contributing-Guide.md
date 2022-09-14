@@ -12,7 +12,7 @@ You will need the following tools and packages:
     1. `nox --session setup` 
     1. `python -m pip install -r src/test/python_tests/requirements.txt` 
 
-1. Install npm packages by running `npm install ci`
+1. Install npm packages by running `npm install`
 
 Your project should now be ready to run and debug.
 
