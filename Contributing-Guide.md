@@ -11,7 +11,7 @@ You will need the following tools and packages:
     1. `python -m venv .venv`, select this environment after creation.
     1. Open a terminal and activate the selected environment. If using VS Code terminal, and you have selected the `.venv` environment, it should auto activate.
     1. `python -m pip install nox black`
-    1. `nox --session setup` 
+    1. `nox --session setup` if you're using Python 3.7. Otherwise, run `python -m pip install -t ./bundled/libs --no-cache-dir --implementation py --no-deps --upgrade -r ./requirements.txt`
     1. `python -m pip install -r src/test/python_tests/requirements.txt` 
 
 1. Install npm packages by running `npm install`
