@@ -8,9 +8,9 @@ You will need the following tools and packages:
 # Getting the project ready
 
 1. Create virtual environment, activate it, and install packages:
-    1. `python -m venv .venv`, select this environment after creation.
+    1. `python -m venv .venv`, select this environment after creation. In VS Code you can use the command `Python: Create Environment` from the command pallet.
     1. Open a terminal and activate the selected environment. If using VS Code terminal, and you have selected the `.venv` environment, it should auto activate.
-    1. `python -m pip install nox black`
+    1. `python -m pip install nox`
     1. `nox --session setup` if you're using Python 3.7. Otherwise, run `python -m pip install -t ./bundled/libs --no-cache-dir --implementation py --no-deps --upgrade -r ./requirements.txt`
     1. `python -m pip install -r src/test/python_tests/requirements.txt` 
 
@@ -27,3 +27,9 @@ Settings needed for this project are defined in `package.json`. These settings a
 # Testing
 
 To test the linter server, we have a custom LSP client. See `src/test/python_tests/test_linting.py` for examples on how to write tests for this project.
+
+# Before Creating Pull Request
+
+Run the following commands from the terminal and address any reported issues:
+* `python -m nox --session tests`
+* `python -m nox --session lint`
