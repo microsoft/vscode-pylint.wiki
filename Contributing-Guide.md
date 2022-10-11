@@ -7,6 +7,7 @@ You will need the following tools and packages:
 
 # Getting the project ready
 
+1. Create a [fork of this repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository) and [clone your fork locally](https://github.com/git-guides/git-clone).
 1. Create virtual environment, activate it, and install packages:
     1. `python -m venv .venv`, select this environment after creation. In VS Code you can use the command `Python: Create Environment` from the command pallet.
     1. Open a terminal and activate the selected environment. If using VS Code terminal, and you have selected the `.venv` environment, it should auto activate.
@@ -28,8 +29,10 @@ Settings needed for this project are defined in `package.json`. These settings a
 
 To test the linter server, we have a custom LSP client. See `src/test/python_tests/test_linting.py` for examples on how to write tests for this project.
 
-# Before Creating Pull Request
+# Creating Pull Request
 
 Run the following commands from the terminal and address any reported issues:
 * `python -m nox --session tests`
 * `python -m nox --session lint`
+
+After the above commands are successful, push your changes to your fork, and create a pull request against the `main` branch in this repo.
