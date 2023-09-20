@@ -1,15 +1,15 @@
 # Requirements
 
 You will need the following tools and packages:
-* NodeJs : 14.19.0
-* Npm : 8.5.0
-* python 3.7 : This is needed for bundled libs
+* [NodeJs](https://nodejs.org/en): 14.19.0
+* Npm: 8.5.0
+* [Python](https://www.python.org/downloads/): 3.7 (this is needed for bundled libs)
 
 # Getting the project ready
 
 1. Create a [fork of this repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo#forking-a-repository) and [clone your fork locally](https://github.com/git-guides/git-clone).
 1. Create virtual environment, activate it, and install packages:
-    1. `python -m venv .venv`, select this environment after creation. In VS Code you can use the command `Python: Create Environment` from the command pallet.
+    1. `python -m venv .venv`, select this environment after creation. In VS Code, if you have the [Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python) installed you can use the command `Python: Create Environment` from the command pallete.
     1. Open a terminal and activate the selected environment. If using VS Code terminal, and you have selected the `.venv` environment, it should auto activate.
     1. `python -m pip install nox`
     1. `nox --session setup` if you're using Python 3.7. Otherwise, run `python -m pip install -t ./bundled/libs --no-cache-dir --implementation py --no-deps --upgrade -r ./requirements.txt`
